@@ -1,1 +1,6 @@
 gcm-diagnose.log
+
+# Simulation and synthesis outputs
+*.vcd
+*.out
+*_synth.v
