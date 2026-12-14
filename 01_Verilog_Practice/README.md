@@ -18,6 +18,7 @@ writing synthesizable RTL, functional verification and synthesis.
 | No. | Exercise | Description | Status |
 |-----|----------|-------------|--------|
 | 01 | Half Adder | Combinational logic design using XOR and AND gates | Completed |
+| 02 | Full Adder | P/G-based combinational RTL design | Completed |
 
 ## Learning Workflow
 
